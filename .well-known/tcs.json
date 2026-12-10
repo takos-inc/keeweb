@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "keeweb",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "tools",
+  "tags": [
+    "tools",
+    "passwords",
+    "keepass",
+    "security"
+  ],
+  "suggestedName": "keeweb",
+  "name": {
+    "ja": "KeeWeb",
+    "en": "KeeWeb"
+  },
+  "description": {
+    "ja": "KeePass 形式（.kdbx）のパスワードデータベースをブラウザ内で安全に閲覧・編集できる、クライアント完結型のオープンソースパスワードマネージャーです。",
+    "en": "A client-side open-source password manager compatible with KeePass (.kdbx) databases, running entirely in the browser with offline support."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "app/icons/android-chrome-512x512.png"
+}
